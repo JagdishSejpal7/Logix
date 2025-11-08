@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LOGIX Chatbot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app" id="app" data-theme="dark">
+    <header>
+      <div class="brand">
+        <div class="logo">L</div>
+        <div class="brand-text">
+          <div class="title-row">
+            <div class="title">LOGIX</div>
+            <div id="timeBadge" class="time-badge" aria-hidden="true"></div>
+          </div>
+          <div class="subtitle">Smart Preprogrammed Chatbot</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn" id="themeToggle" title="Toggle Theme">Light</button>
+        <button class="btn" id="openHelpTop" title="Open Help">Help</button>
+        <button class="btn" id="clearBtn">Clear</button>
+        <button class="btn" id="exportBtn">Export</button>
+      </div>
+    </header>
+
+    <main class="chat" id="chat" aria-live="polite"></main>
+
+    <footer class="composer">
+      <div class="input">
+        <textarea id="input" placeholder="Ask LOGIX something..." spellcheck="true"></textarea>
+        <div id="suggestions" class="suggestions"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <button class="send" id="sendBtn">Send</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Help modal / README -->
+  <div id="helpModal" class="help-modal" aria-hidden="true" role="dialog" aria-labelledby="helpTitle">
+    <div class="help-panel">
+      <header class="help-header">
+        <h2 id="helpTitle">LOGIX — Help & Examples</h2>
+        <div class="help-actions">
+          <button id="printHelp" class="btn small">Print</button>
+          <button id="closeHelp" class="btn small">Close</button>
+        </div>
+      </header>
+
+      <div class="help-body" id="helpBody">
+        <!-- Filled by JS -->
+      </div>
+    </div>
+    <button class="help-backdrop" id="helpBackdrop" aria-hidden="true"></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
